@@ -21,3 +21,4 @@ installing this package by using the GoDoc site here:
 https://pkg.go.dev/github.com/google/uuid
 
 Test Quitus : ligne de test (20261222T172143Z).
+Relance Quitus (20261222T172850Z).
